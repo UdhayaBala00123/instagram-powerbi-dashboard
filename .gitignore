@@ -1,0 +1,18 @@
+# Power BI cache
+*.tmp
+*.bak
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Excel temporary files
+~$*.xlsx
